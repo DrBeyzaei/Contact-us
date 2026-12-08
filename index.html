@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#4b2d1e">
+
+<title>ارتباط با ما | RADIA</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(145deg, #f8f1e7, #e9d8c3);
+    color: #493020;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.container {
+    width: 100%;
+    max-width: 480px;
+    background: rgba(255,255,255,0.72);
+    border: 1px solid rgba(139,100,65,0.2);
+    border-radius: 25px;
+    padding: 30px 25px;
+    box-shadow: 0 15px 45px rgba(83,53,31,0.12);
+    text-align: center;
+}
+
+.logo {
+    width: 100%;
+    max-width: 350px;
+    height: 190px;
+    object-fit: contain;
+    margin-bottom: 10px;
+    mix-blend-mode: multiply;
+}
+
+h1 {
+    font-size: 21px;
+    font-weight: 800;
+    color: #573722;
+    margin-bottom: 7px;
+}
+
+.subtitle {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #a17b53;
+    margin-bottom: 25px;
+    direction: ltr;
+}
+
+.line {
+    height: 1px;
+    background: linear-gradient(to right, transparent, #b18a5b, transparent);
+    margin: 20px 0;
+}
+
+.section {
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+.section-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #956c43;
+    margin-bottom: 12px;
+}
+
+.info {
+    background: #f7f0e7;
+    border: 1px solid #ebddcb;
+    border-radius: 14px;
+    padding: 15px;
+    line-height: 2;
+    font-size: 14px;
+    color: #493020;
+}
+
+.phone-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.phone {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f7f0e7;
+    border: 1px solid #ebddcb;
+    padding: 13px 15px;
+    border-radius: 13px;
+    text-decoration: none;
+    color: #493020;
+    transition: 0.25s;
+}
+
+.phone:hover {
+    background: #eee0cd;
+    transform: translateY(-2px);
+}
+
+.phone-label {
+    font-size: 13px;
+}
+
+.phone-number {
+    direction: ltr;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.map-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    border-radius: 13px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.25s;
+}
+
+.google {
+    background: #533725;
+    color: #fff;
+}
+
+.neshan {
+    background: #b18a5b;
+    color: white;
+}
+
+.map-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 15px rgba(83,53,31,0.15);
+}
+
+.footer {
+    margin-top: 25px;
+    font-size: 11px;
+    color: #a58b70;
+}
+
+@media (max-width: 400px) {
+    .container {
+        padding: 23px 17px;
+    }
+
+    h1 {
+        font-size: 18px;
+    }
+
+    .logo {
+        height: 155px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <img src="logo.webp" alt="RADIA Logo" class="logo">
+
+    <h1>مؤسسه رادیولوژی و سونوگرافی دکتر بیضایی</h1>
+
+    <div class="subtitle">
+        RADIOLOGY &amp; IMAGING CENTER
+    </div>
+
+    <div class="line"></div>
+
+    <div class="section">
+        <div class="section-title">📍 آدرس مرکز</div>
+        <div class="info">
+            تربت حیدریه، فردوسی ۷، ساختمان توسلی
+            <br>
+            جنب درمانگاه موسی ابن جعفر
+            <br>
+            طبقه چهارم
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">☎️ راه‌های ارتباطی</div>
+
+        <div class="phone-list">
+
+            <a href="tel:0915000000" class="phone">
+                <span class="phone-label">تلفن همراه</span>
+                <span class="phone-number">0915000000</span>
+            </a>
+
+            <a href="tel:051000000" class="phone">
+                <span class="phone-label">تلفن ثابت</span>
+                <span class="phone-number">051000000</span>
+            </a>
+
+        </div>
+    </div>
+
+    <div class="line"></div>
+
+    <div class="section-title">🗺️ موقعیت مکانی ما</div>
+
+    <div class="buttons">
+
+        <a id="neshan" class="map-button neshan"
+           href="https://neshan.org/maps/search/"
+           target="_blank" rel="noopener">
+            مشاهده آدرس در نشان
+        </a>
+
+        <a id="google" class="map-button google"
+           href="https://www.google.com/maps/search/?api=1&query="
+           target="_blank" rel="noopener">
+            مشاهده آدرس در Google Maps
+        </a>
+
+    </div>
+
+    <div class="footer">
+        RADIA © 2026
+        <br>
+        با آرزوی سلامتی برای شما
+    </div>
+
+</div>
+
+<script>
+const address = "تربت حیدریه، فردوسی ۷، ساختمان توسلی، جنب درمانگاه موسی ابن جعفر، طبقه چهارم";
+
+const encodedAddress = encodeURIComponent(address);
+
+document.getElementById("google").href =
+    "https://www.google.com/maps/search/?api=1&query=" + encodedAddress;
+
+document.getElementById("neshan").href =
+    "https://neshan.org/maps/search/" + encodedAddress;
+</script>
+
+</body>
+</html>
