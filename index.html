@@ -79,6 +79,24 @@ body {
 
 /* محتوای اصلی */
 
+    .clinic-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    text-align: center;
+}
+
+.main-title {
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.doctor-name {
+    font-size: 19px;
+    font-weight: 600;
+}
+
 .content {
     flex: 1;
     padding: 0 20px 15px;
@@ -274,9 +292,10 @@ h1 {
     <main class="content">
 
         <!-- نام مؤسسه -->
-        <h1>
-            مؤسسه رادیولوژی و سونوگرافی دکتر بیضایی
-        </h1>
+        <h1 class="clinic-title">
+    <span class="main-title">مؤسسه رادیولوژی و سونوگرافی رادیا</span>
+    <span class="doctor-name">دکتر بهنام بیضایی</span>
+</h1>
 
         <div class="separator"></div>
 
